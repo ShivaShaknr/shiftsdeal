@@ -37,7 +37,7 @@ export function venueApprovedEmail({
           Hi <strong style="color:#111827;">${contactName || "Customer"}</strong>,
           <br />
           <br/>
-          Thank you for booking with ShiftsDeal. Your booking request for <strong>${eventName || "-"}</strong>  has been approved by the venue owner. Please complete the payment to confirm your booking.
+          Thank you for booking with ShiftsDeal !. Your booking request for <strong>${eventName || "-"}</strong>  has been approved by the venue owner. Please complete the payment to confirm your booking.
         </p>
         <a 
             href="https://shiftsdeal.vercel.app/bookings"
